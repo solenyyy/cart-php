@@ -1,0 +1,64 @@
+body {
+    background-color: #f5f7fa;
+    color: #000;
+}
+body.dark {
+    background-color: #1f1f1f;
+    color: #fff;
+}
+
+.product-card {
+    transition: box-shadow .25s ease;
+}
+.product-card:hover {
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+.btn-primary, .bg-primary {
+    background-color: #d53068 !important;
+    border-color: #d53068 !important;
+    color: #fff !important;
+}
+.btn-primary:hover, .bg-primary:hover {
+    background-color: #bf275c !important;
+    border-color: #bf275c !important;
+    color: #fff !important;
+}
+.btn-outline-primary {
+    color: #d53068 !important;
+    border-color: #d53068 !important;
+}
+.btn-outline-primary:hover {
+    background-color: #d53068 !important;
+    color: #fff !important;
+    border-color: #bf275c !important;
+}
+
+.btn-success, .bg-success {
+    background-color: #31b875 !important;
+    border-color: #31b875 !important;
+    color: #fff !important;
+}
+.btn-success:hover, .bg-success:hover {
+    background-color: #269e3c !important;
+    border-color: #269e3c !important;
+    color: #fff !important;
+}
+
+.btn-info, .bg-info {
+    background-color: #4285f4 !important;
+    border-color: #4285f4 !important;
+    color: #fff !important;
+}
+.btn-info:hover, .bg-info:hover {
+    background-color: #1a5fcc !important;
+    border-color: #1a5fcc !important;
+    color: #fff !important;
+}
+
+.badge-secondary {
+    background-color: #d53068 !important;
+    color: #fff !important;
+}
+.text-primary {
+    color: #d53068 !important;
+}
